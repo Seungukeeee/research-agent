@@ -1,0 +1,101 @@
+[
+  {
+    "source_company": "MSFT",
+    "target_company": "NVDA",
+    "source_market": "US",
+    "target_market": "US",
+    "relation_type": "ai_capex_demand",
+    "demand_leverage": 0.95,
+    "substitutability": "low",
+    "evidence_summary": "Hyperscaler AI data-center CapEx expansion directly drives GPU accelerator demand (Bottleneck Score Part 1-4 anchor).",
+    "source_doc": "SEC_10K_MSFT_2024"
+  },
+  {
+    "source_company": "NVDA",
+    "target_company": "SK하이닉스",
+    "source_market": "US",
+    "target_market": "KR",
+    "relation_type": "hbm_bottleneck_supplier",
+    "demand_leverage": 0.92,
+    "substitutability": "low",
+    "evidence_summary": "HBM3/HBM3E high-bandwidth memory is a critical packaging bottleneck for AI GPU accelerators.",
+    "source_doc": "DART_SKHynix_2024_BusinessReport"
+  },
+  {
+    "source_company": "SK하이닉스",
+    "target_company": "한미반도체",
+    "source_market": "KR",
+    "target_market": "KR",
+    "relation_type": "equipment_bottleneck_supplier",
+    "demand_leverage": 0.88,
+    "substitutability": "low",
+    "evidence_summary": "Dual TC Bonder equipment is an essential hidden mid-cap bottleneck for HBM stacking yield.",
+    "source_doc": "DART_HanmiSemi_2024_BusinessReport"
+  },
+  {
+    "source_company": "SK하이닉스",
+    "target_company": "AMAT",
+    "source_market": "KR",
+    "target_market": "US",
+    "relation_type": "wafer_fab_equipment",
+    "demand_leverage": 0.78,
+    "substitutability": "low",
+    "evidence_summary": "Deposition and etch equipment from AMAT scales directly with memory fab CapEx.",
+    "source_doc": "SEC_10K_AMAT_2024"
+  },
+  {
+    "source_company": "삼성전자",
+    "target_company": "AMAT",
+    "source_market": "KR",
+    "target_market": "US",
+    "relation_type": "wafer_fab_equipment",
+    "demand_leverage": 0.80,
+    "substitutability": "low",
+    "evidence_summary": "Advanced node foundry and memory line investments require AMAT process equipment.",
+    "source_doc": "SEC_10K_AMAT_2024"
+  },
+  {
+    "source_company": "NVDA",
+    "target_company": "삼성전자",
+    "source_market": "US",
+    "target_market": "KR",
+    "relation_type": "memory_and_foundry_candidate",
+    "demand_leverage": 0.62,
+    "substitutability": "medium",
+    "evidence_summary": "Dual relationship: HBM qualification/supply candidate while competing indirectly in logic foundry ecosystems.",
+    "source_doc": "DART_SamsungElectronics_2024_BusinessReport"
+  },
+  {
+    "source_company": "MSFT",
+    "target_company": "삼성전자",
+    "source_market": "US",
+    "target_market": "KR",
+    "relation_type": "enterprise_ssd_dram_supplier",
+    "demand_leverage": 0.70,
+    "substitutability": "medium",
+    "evidence_summary": "Cloud server DRAM and enterprise SSD demand tracks hyperscaler infrastructure spend.",
+    "source_doc": "DART_SamsungElectronics_2024_BusinessReport"
+  },
+  {
+    "source_company": "NVDA",
+    "target_company": "삼성전기",
+    "source_market": "US",
+    "target_market": "KR",
+    "relation_type": "mlcc_and_fc_bga_substrate",
+    "demand_leverage": 0.68,
+    "substitutability": "medium",
+    "evidence_summary": "High-capacitance AI server MLCC and FC-BGA substrates scale with GPU server board complexity.",
+    "source_doc": "DART_Semco_2024_BusinessReport"
+  },
+  {
+    "source_company": "삼성전자",
+    "target_company": "삼성전기",
+    "source_market": "KR",
+    "target_market": "KR",
+    "relation_type": "affiliate_component_supplier",
+    "demand_leverage": 0.74,
+    "substitutability": "medium",
+    "evidence_summary": "Core MLCC, camera module, and package substrate supply to flagship mobile and server divisions.",
+    "source_doc": "DART_Semco_2024_BusinessReport"
+  }
+]

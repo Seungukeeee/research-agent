@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "black-swan-research": {
+      "command": "/Users/seunguk-lee/Desktop/my_project/black-swan-engine/research-agent/.venv/bin/python",
+      "args": [
+        "-m",
+        "research_agent.mcp_server.server"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/seunguk-lee/Desktop/my_project/black-swan-engine/research-agent/src",
+        "DB_PATH": "/Users/seunguk-lee/Desktop/my_project/black-swan-engine/research-agent/data/research_agent.db"
+      }
+    }
+  }
+}

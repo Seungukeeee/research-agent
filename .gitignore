@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/research_agent.db
+data/raw/
+eval_report_*.md
+.DS_Store

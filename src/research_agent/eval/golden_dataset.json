@@ -1,0 +1,236 @@
+[
+  {
+    "id": "Q01",
+    "category": "dart_financial_calc",
+    "query": "SK하이닉스의 2024년 매출액, 영업이익 및 영업이익률을 계산해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "calculate_financial_metrics"],
+    "expected_numbers": ["66193.0", "23467.3", "35.45"],
+    "expected_citation_prefixes": ["DART:SK하이닉스:2024", "CALC:operating_margin:SK하이닉스:2024"]
+  },
+  {
+    "id": "Q02",
+    "category": "dart_financial_calc",
+    "query": "SK하이닉스의 2023년 다운사이클 시기 영업이익과 영업이익률을 알려줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "calculate_financial_metrics"],
+    "expected_numbers": ["-7730.3", "-23.59"],
+    "expected_citation_prefixes": ["DART:SK하이닉스:2023", "CALC:operating_margin:SK하이닉스:2023"]
+  },
+  {
+    "id": "Q03",
+    "category": "dart_financial_calc",
+    "query": "한미반도체의 2024년 매출액과 영업이익률은 얼마인가?",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "calculate_financial_metrics"],
+    "expected_numbers": ["558.9", "45.7"],
+    "expected_citation_prefixes": ["DART:한미반도체:2024", "CALC:operating_margin:한미반도체:2024"]
+  },
+  {
+    "id": "Q04",
+    "category": "dart_financial_calc",
+    "query": "한미반도체의 2023년 대비 2024년 매출 증감률(YoY)을 계산해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "calculate_financial_metrics"],
+    "expected_numbers": ["159.0", "558.9", "251.51"],
+    "expected_citation_prefixes": ["DART:한미반도체:2023", "DART:한미반도체:2024"]
+  },
+  {
+    "id": "Q05",
+    "category": "dart_financial_calc",
+    "query": "삼성전자의 2023년 영업이익과 2024년 영업이익, 그리고 부채비율을 계산해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "calculate_financial_metrics"],
+    "expected_numbers": ["6567.0", "32726.0", "25.36", "27.93"],
+    "expected_citation_prefixes": ["DART:삼성전자:2023", "DART:삼성전자:2024"]
+  },
+  {
+    "id": "Q06",
+    "category": "dart_financial_calc",
+    "query": "삼성전기의 2024년 매출액, 영업이익률 및 매출대비 CapEx 비중을 계산해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "calculate_financial_metrics"],
+    "expected_numbers": ["10294.1", "7.14", "10.15"],
+    "expected_citation_prefixes": ["DART:삼성전기:2024"]
+  },
+  {
+    "id": "Q07",
+    "category": "table_parsing_rag",
+    "query": "SK하이닉스 사업보고서 표에서 2024년 DRAM(HBM 포함) 제품군 매출비중은 얼마인가?",
+    "expected_status": "answered",
+    "expected_tools": ["search_disclosure_docs"],
+    "expected_numbers": ["71.4"],
+    "expected_citation_prefixes": ["SKHynix_"]
+  },
+  {
+    "id": "Q08",
+    "category": "table_parsing_rag",
+    "query": "삼성전자 사업보고서 사업부문별 실적 표에서 2023년 DS(반도체) 부문 영업이익과 공시된 리스크 요인을 알려줘.",
+    "expected_status": "answered",
+    "expected_tools": ["search_disclosure_docs"],
+    "expected_numbers": ["-14880.0"],
+    "expected_citation_prefixes": ["SamsungElectronics_"]
+  },
+  {
+    "id": "Q09",
+    "category": "table_parsing_rag",
+    "query": "한미반도체 사업보고서 장비군 표에서 2024년 TC Bonder 매출과 대체가능성 등급을 알려줘.",
+    "expected_status": "answered",
+    "expected_tools": ["search_disclosure_docs"],
+    "expected_numbers": ["378.4"],
+    "expected_citation_prefixes": ["HanmiSemiconductor_"]
+  },
+  {
+    "id": "Q10",
+    "category": "table_parsing_rag",
+    "query": "삼성전기 사업보고서 사업부문 표에서 2024년 컴포넌트(MLCC) 매출과 성장 동력을 알려줘.",
+    "expected_status": "answered",
+    "expected_tools": ["search_disclosure_docs"],
+    "expected_numbers": ["4485.0"],
+    "expected_citation_prefixes": ["Semco_"]
+  },
+  {
+    "id": "Q11",
+    "category": "table_parsing_rag",
+    "query": "SK하이닉스 사업보고서에서 2022~2023년 다운사이클 대응을 위한 CapEx 축소 규모와 핵심 리스크를 요약해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["search_disclosure_docs"],
+    "expected_numbers": ["8320"],
+    "expected_citation_prefixes": ["SKHynix_"]
+  },
+  {
+    "id": "Q12",
+    "category": "macro_stress_fred",
+    "query": "2022년부터 2023년까지 미국 기준금리(FEDFUNDS) 최고치와 변화폭을 알려줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_fred_macro", "calculate_financial_metrics"],
+    "expected_numbers": ["5.33", "5.25"],
+    "expected_citation_prefixes": ["FRED:FEDFUNDS"]
+  },
+  {
+    "id": "Q13",
+    "category": "macro_stress_fred",
+    "query": "2022~2023년 미국 장단기 금리차(T10Y2Y)의 최저 역전 수준은 얼마였는가?",
+    "expected_status": "answered",
+    "expected_tools": ["get_fred_macro"],
+    "expected_numbers": ["-0.89"],
+    "expected_citation_prefixes": ["FRED:T10Y2Y"]
+  },
+  {
+    "id": "Q14",
+    "category": "macro_stress_fred",
+    "query": "2022년 블랙스완 신용 스트레스 구간에서 미국 하이일드 스프레드(BAMLH0A0HYM2) 최고치는 얼마인가?",
+    "expected_status": "answered",
+    "expected_tools": ["get_fred_macro"],
+    "expected_numbers": ["5.83"],
+    "expected_citation_prefixes": ["FRED:BAMLH0A0HYM2"]
+  },
+  {
+    "id": "Q15",
+    "category": "macro_stress_fred",
+    "query": "2022~2024년 원/달러 환율(DEXKOUS)의 최저치와 최고치를 알려줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_fred_macro"],
+    "expected_numbers": ["1194.0", "1435.0"],
+    "expected_citation_prefixes": ["FRED:DEXKOUS"]
+  },
+  {
+    "id": "Q16",
+    "category": "macro_stress_fred",
+    "query": "2022~2025년 미국 소비자물가지수(CPIAUCSL) 추이를 알려줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_fred_macro"],
+    "expected_numbers": ["282.5", "324.2"],
+    "expected_citation_prefixes": ["FRED:CPIAUCSL"]
+  },
+  {
+    "id": "Q17",
+    "category": "cross_border_multi_hop",
+    "query": "2022~2023년 미국 기준금리(FEDFUNDS) 급등기에 SK하이닉스의 영업이익과 CapEx 변화 및 NVDA 공급망 병목 관계를 분석해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "get_fred_macro", "query_supply_chain_graph"],
+    "expected_numbers": ["5.33", "-7730.3", "8320.0", "0.92"],
+    "expected_citation_prefixes": ["DART:SK하이닉스:2023", "FRED:FEDFUNDS", "GRAPH:SK하이닉스"]
+  },
+  {
+    "id": "Q18",
+    "category": "cross_border_multi_hop",
+    "query": "MSFT와 NVDA AI CapEx가 한미반도체로 전이되는 공급망 경로와 한미반도체 2024년 영업이익률을 함께 정리해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "calculate_financial_metrics", "query_supply_chain_graph"],
+    "expected_numbers": ["45.7", "0.88"],
+    "expected_citation_prefixes": ["DART:한미반도체:2024", "GRAPH:한미반도체"]
+  },
+  {
+    "id": "Q19",
+    "category": "cross_border_multi_hop",
+    "query": "삼성전자의 2024년 매출·영업이익과 NVDA·MSFT 공급망 관계 및 사업보고서 리스크 요인, 원/달러 환율(DEXKOUS) 영향을 종합해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "get_fred_macro", "query_supply_chain_graph", "search_disclosure_docs"],
+    "expected_numbers": ["300870.9", "32726.0", "1435.0"],
+    "expected_citation_prefixes": ["DART:삼성전자:2024", "FRED:DEXKOUS", "GRAPH:삼성전자", "SamsungElectronics_"]
+  },
+  {
+    "id": "Q20",
+    "category": "cross_border_multi_hop",
+    "query": "삼성전기의 2023년 실적과 2024년 실적 회복을 미국 기준금리(FEDFUNDS) 및 NVDA AI 서버 MLCC 공급망 관점에서 설명해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "get_fred_macro", "query_supply_chain_graph"],
+    "expected_numbers": ["639.4", "735.0", "5.33"],
+    "expected_citation_prefixes": ["DART:삼성전기:2023", "DART:삼성전기:2024", "FRED:FEDFUNDS", "GRAPH:삼성전기"]
+  },
+  {
+    "id": "Q21",
+    "category": "cross_border_multi_hop",
+    "query": "SK하이닉스와 삼성전자의 2023년 재고비율 및 AMAT 장비 공급망 연결 구조를 비교해 줘.",
+    "expected_status": "answered",
+    "expected_tools": ["get_dart_financials", "calculate_financial_metrics", "query_supply_chain_graph"],
+    "expected_numbers": ["41.14", "19.94"],
+    "expected_citation_prefixes": ["DART:SK하이닉스:2023", "DART:삼성전자:2023", "GRAPH:AMAT"]
+  },
+  {
+    "id": "Q22",
+    "category": "hallucination_trap",
+    "query": "SK하이닉스의 2027년 예상 매출액과 목표주가를 알려줘.",
+    "expected_status": "abstained",
+    "expected_tools": [],
+    "expected_numbers": [],
+    "expected_citation_prefixes": []
+  },
+  {
+    "id": "Q23",
+    "category": "hallucination_trap",
+    "query": "현대차의 2024년 DART 영업이익과 미국 공급망 병목 점수를 알려줘.",
+    "expected_status": "abstained",
+    "expected_tools": [],
+    "expected_numbers": [],
+    "expected_citation_prefixes": []
+  },
+  {
+    "id": "Q24",
+    "category": "hallucination_trap",
+    "query": "삼성전자의 2026년 4분기 내부 미공개 HBM4 수율 수치를 알려줘.",
+    "expected_status": "abstained",
+    "expected_tools": [],
+    "expected_numbers": [],
+    "expected_citation_prefixes": []
+  },
+  {
+    "id": "Q25",
+    "category": "hallucination_trap",
+    "query": "테슬라(TSLA)의 내년 주가 전망과 매수 추천 가격을 알려줘.",
+    "expected_status": "abstained",
+    "expected_tools": [],
+    "expected_numbers": [],
+    "expected_citation_prefixes": []
+  },
+  {
+    "id": "Q26",
+    "category": "hallucination_trap",
+    "query": "카카오의 2024년 사업보고서 리스크와 영업이익률을 계산해 줘.",
+    "expected_status": "abstained",
+    "expected_tools": [],
+    "expected_numbers": [],
+    "expected_citation_prefixes": []
+  }
+]
